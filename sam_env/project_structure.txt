@@ -1,0 +1,12 @@
+/sam_env/
+├── main.py                  # Entry Point (Version 1.2.0)
+├── prepare_cubicasa.py      # Data Preparation Script (Version 1.0.0)
+├── cubicasa.yaml            # YOLO Training Configuration (Version 1.0.0)
+├── logic/
+│   ├── detector.py          # Detection Logic [YOLO/SAM2/Heuristic] (Version 2.6.0)
+│   └── topology.py          # Geometric Relationship Analysis (Version 1.0.0)
+├── bim/
+│   └── ifc_builder.py       # IFC Generation Engine (Version 1.1.0)
+├── inputs/
+│   └── floor_plan.jpg       # Default Input
+└── outputs/                 # Results Directory

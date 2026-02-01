@@ -1,0 +1,15 @@
+# File: cubicasa.yaml
+# Version: 1.0.0
+# Description: Configuration for training YOLOv8 on CubiCasa5K data.
+
+path: /home/ubuntu/sam_env/cubicasa_yolo_format # UPDATE THIS PATH
+train: images/train
+val:   images/val
+test:  images/test
+
+names:
+  0: Wall
+  1: Window
+  2: Door
+  3: Room
+  4: Furniture
